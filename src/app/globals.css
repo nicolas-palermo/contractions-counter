@@ -1,0 +1,34 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-warm-50: #FDF6F0;
+  --color-warm-100: #F5EDE4;
+  --color-warm-200: #EDE3D8;
+  --color-warm-text: #5C4A3A;
+  --color-warm-muted: #A89580;
+  --color-warm-accent: #E8796E;
+  --color-warm-accent-dark: #D4625A;
+  --font-serif: 'DM Serif Display', serif;
+  --font-sans: 'DM Sans', sans-serif;
+}
+
+@keyframes pulse-button {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.05); }
+}
+
+@keyframes fade-in {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes breathe {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.7; }
+}
+
+body {
+  background: var(--color-warm-50);
+  color: var(--color-warm-text);
+  font-family: var(--font-sans);
+}
